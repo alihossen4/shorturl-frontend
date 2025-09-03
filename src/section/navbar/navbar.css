@@ -1,0 +1,7 @@
+header{
+     background:linear-gradient(to right, #369ee4 0%, #3e3cc7 100%);
+     background-clip: text;
+     background-size: 200%;
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+}

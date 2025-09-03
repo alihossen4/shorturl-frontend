@@ -1,0 +1,43 @@
+input{
+     cursor:text;
+     text-box-edge:inherit;
+     outline: #d0d0d6 solid 2px;
+     padding: 3px;
+     margin: 20px 8px;
+     padding-left: 8px;
+     font-size: 25px;
+}
+input:hover{
+    outline: #080808 solid 2px;
+}
+.input_field{
+    display: flex;
+    gap: 0px;
+}
+
+
+.slide_button{
+    position: relative;
+    overflow: hidden;
+    background-color: #007bff;
+    color: white;
+
+}
+.slide_layer{
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background:rgba(255, 255, 255, 0.4);
+    animation: sideEffect 0.6s ease-out forwards;
+    pointer-events: none;
+}
+@keyframes sideEffect{
+    0%{
+        left: 100%;
+    }
+    100%{
+        left: -100%;
+    }
+}

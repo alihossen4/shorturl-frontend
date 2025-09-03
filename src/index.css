@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  --bg-color: #f3f0f0;
+  --text-color: black;
+}
+
+.dark-mode {
+  --bg-color: #121212;
+  --text-color: white;
+}
+
+body{
+  background: var(--bg-color);
+  color: var(--text-color);
+}
